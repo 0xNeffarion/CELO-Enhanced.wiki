@@ -1,34 +1,19 @@
-Company of ELO Enhanced (CELO) is a multi-purpose tool for the Company of Heroes franchise (CoH1 & CoH2) so that you can have more control of your game and be more organized. CELO has been made from scratch since the last release (beta) and is now much more improved and stable.
+Most common issues and fixes:
 
-Features
+**Issue 1**
+When opening CELO or opening the Game Watcher you get a message saying: "A Critical error caused the application to crash! The exception has been logged."  
 
-Supports Company of Heroes 2 & Company of Heroes 1 Game Watcher - Detects matches and provides you with a whole lot of information about you and the players involved in it:
+**Fix:**
+Open Windows Search and type: Services, open it up and find "Performance Counter DLL Host", Right Click it and set it to Automatic and Start that service. Once that is done, open Windows Search again, type: CMD, Right Click the command prompt and Run as admin. Type: lodctr /r Hit enter, if no error is reported, restart pc and you are good to go. if not then run the cmd as admin again and type: %SystemRoot%\SysWow64\lodctr /r
 
-Displays the Ladder Rank, Level, Hours Played and the SteamID & Nickname of all the players;
-CPM Counter (Clicks per Minute);
-Players Factions;
-Battle-Servers Ping.
 
-Replay Manager - Manage all your game replays and also do some nasty stuff with them:
+***
 
-Replay ordering, deleting and renaming, filtering, all from a User-Interface;
-Replay Version changing;
-Replay uploading directly to COH2.ORG (CoH2 only).
+**Issue 2**
+CELO User interface seems to be laggy or sluggish  
 
-Match History Viewer - A complete list is created and maintained so you can have all your previous games and replays saved:
+**Fix:**
 
-Saves each match with all players information;
-Saves all matches replays incase you need them later or forget to save them;
-Match ordering and filtering by players or maps.
-
-Livestream Displayer - A handy tool for live-streamers which want their viewers to be inside all the game's action:
-
-Creates files to include in Open Broadcaster (or similar software) so that the stream will display the players information formatted as the user wants as soon a match starts.
-
-Hot-Key Creator - Lets you create AutoHotkey scripts with ease for Company of Heroes 2
-
-Company of ELO - Enhanced (CELO Enhanced) is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with this program. If not, see http://www.gnu.org/licenses/.
+1 - [Download and install the latest .Net Framework at Microsoft website](https://www.microsoft.com/en-us/download/details.aspx?id=48130)
+2 - [Download and install DirectX Runtime](http://www.microsoft.com/en-us/download/details.aspx?id=35)
+3 - Go to the preferences on CELO and on the "Main" tab uncheck "Use Hardware Acceleration on the UI". Restart CELO (File -> Restart)
